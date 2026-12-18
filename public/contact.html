@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -16,7 +17,7 @@
     /* Info side */
     .contact-info-card {
       background: var(--black-card);
-      border: 1px solid rgba(212,168,67,0.15);
+      border: 1px solid rgba(212, 168, 67, 0.15);
       border-radius: 8px;
       padding: 36px;
       position: sticky;
@@ -29,7 +30,7 @@
       margin-bottom: 8px;
     }
 
-    .contact-info-card > p {
+    .contact-info-card>p {
       color: var(--grey);
       font-size: 14px;
       line-height: 1.7;
@@ -48,7 +49,7 @@
       height: 44px;
       min-width: 44px;
       border-radius: 8px;
-      background: rgba(212,168,67,0.1);
+      background: rgba(212, 168, 67, 0.1);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -64,13 +65,16 @@
       margin-bottom: 4px;
     }
 
-    .contact-detail p, .contact-detail a {
+    .contact-detail p,
+    .contact-detail a {
       font-size: 15px;
       color: var(--white);
       font-family: 'Inter', sans-serif;
     }
 
-    .contact-detail a:hover { color: var(--gold); }
+    .contact-detail a:hover {
+      color: var(--gold);
+    }
 
     .whatsapp-btn {
       display: flex;
@@ -92,12 +96,14 @@
       transform: translateY(-2px);
     }
 
-    .whatsapp-btn .wa-icon { font-size: 22px; }
+    .whatsapp-btn .wa-icon {
+      font-size: 22px;
+    }
 
     /* Form side */
     .booking-form-card {
       background: var(--black-card);
-      border: 1px solid rgba(212,168,67,0.15);
+      border: 1px solid rgba(212, 168, 67, 0.15);
       border-radius: 8px;
       padding: 40px;
     }
@@ -108,7 +114,7 @@
       margin-bottom: 6px;
     }
 
-    .booking-form-card > p {
+    .booking-form-card>p {
       color: var(--grey);
       font-size: 14px;
       margin-bottom: 32px;
@@ -122,7 +128,7 @@
 
     .success-msg {
       display: none;
-      background: rgba(44,122,75,0.15);
+      background: rgba(44, 122, 75, 0.15);
       border: 1px solid var(--green-light);
       border-radius: 6px;
       padding: 16px 20px;
@@ -132,34 +138,58 @@
       text-align: center;
     }
 
-    .success-msg.show { display: block; }
+    .success-msg.show {
+      display: block;
+    }
 
     /* Hours */
     .hours-row {
       display: flex;
       justify-content: space-between;
       padding: 10px 0;
-      border-bottom: 1px solid rgba(255,255,255,0.05);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
       font-size: 14px;
     }
 
-    .hours-row:last-child { border-bottom: none; }
-    .hours-row .day { color: var(--grey); }
-    .hours-row .time { color: var(--white); font-weight: 500; }
-    .hours-row .closed { color: rgba(255,255,255,0.3); }
+    .hours-row:last-child {
+      border-bottom: none;
+    }
+
+    .hours-row .day {
+      color: var(--grey);
+    }
+
+    .hours-row .time {
+      color: var(--white);
+      font-weight: 500;
+    }
+
+    .hours-row .closed {
+      color: rgba(255, 255, 255, 0.3);
+    }
 
     @media (max-width: 900px) {
-      .contact-grid { grid-template-columns: 1fr; }
-      .contact-info-card { position: static; }
-      .form-row { grid-template-columns: 1fr; }
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-info-card {
+        position: static;
+      }
+
+      .form-row {
+        grid-template-columns: 1fr;
+      }
     }
   </style>
-<script src="js/theme.js"></script>
+  <script src="js/theme.js"></script>
 </head>
+
 <body>
 
   <!-- NAVBAR -->
-  <header class="navbar"><nav class="container" aria-label="Main">
+  <header class="navbar">
+    <nav class="container" aria-label="Main">
       <div class="nav-logo">
         <span class="logo-icon">🧹</span>
         <span class="logo-text">Golden Broom</span>
@@ -171,10 +201,11 @@
         <li><a href="contact.html" class="nav-cta active">Book Now</a></li>
       </ul>
       <button class="theme-toggle" type="button"></button>
-<button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+      <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
         <span></span><span></span><span></span>
       </button>
-    </nav></header>
+    </nav>
+  </header>
 
   <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile">
     <a href="index.html">Home</a>
@@ -182,164 +213,173 @@
     <a href="about.html">About Us</a>
     <a href="contact.html" class="active">Book Now</a>
   </nav>
-<main>
+  <main>
 
-  <!-- PAGE HEADER -->
-  <header class="page-header" style="background: linear-gradient(135deg, rgba(13,13,13,0.88) 0%, rgba(26,71,49,0.85) 100%), url('images/laundry.png') center center / cover no-repeat;">
-    <p class="section-label">Get In Touch</p>
-    <h1>Book a <span>Cleaning</span></h1>
-    <p>Fill the form below or reach us directly on WhatsApp. We respond within 24 hours.</p></header>
+    <!-- PAGE HEADER -->
+    <header class="page-header"
+      style="background: linear-gradient(135deg, rgba(13,13,13,0.88) 0%, rgba(26,71,49,0.85) 100%), url('images/laundry.png') center center / cover no-repeat;">
+      <p class="section-label">Get In Touch</p>
+      <h1>Book a <span>Cleaning</span></h1>
+      <p>Fill the form below or reach us directly on WhatsApp. We respond within 24 hours.</p>
+    </header>
 
-  <!-- CONTACT SECTION -->
-  <section class="section-soft">
-    <div class="container">
-      <div class="contact-grid">
+    <!-- CONTACT SECTION -->
+    <section class="section-soft">
+      <div class="container">
+        <div class="contact-grid">
 
-        <!-- LEFT: Contact Info -->
-        <div>
-          <aside class="contact-info-card">
-            <h3>Contact Details</h3>
-            <p>Reach us directly by phone, WhatsApp, or fill in the booking form and we'll get back to you.</p>
+          <!-- LEFT: Contact Info -->
+          <div>
+            <aside class="contact-info-card">
+              <h3>Contact Details</h3>
+              <p>Reach us directly by phone, WhatsApp, or fill in the booking form and we'll get back to you.</p>
 
-            <div class="contact-detail">
-              <div class="c-icon">📞</div>
-              <div>
-                <h4>Phone</h4>
-                <a href="tel:0596613521">0596 613 521</a>
+              <div class="contact-detail">
+                <div class="c-icon">📞</div>
+                <div>
+                  <h4>Phone</h4>
+                  <a href="tel:0596613521">0596 613 521</a>
+                </div>
               </div>
-            </div>
 
-            <div class="contact-detail">
-              <div class="c-icon"><img class="wa-ico" src="images/whatsapp-logo.webp" alt="" width="22" height="22"></div>
-              <div>
-                <h4>WhatsApp</h4>
-                <a href="https://wa.me/233596613521" target="_blank">0596 613 521</a>
+              <div class="contact-detail">
+                <div class="c-icon"><img class="wa-ico" src="images/whatsapp-logo.webp" alt="" width="22" height="22">
+                </div>
+                <div>
+                  <h4>WhatsApp</h4>
+                  <a href="https://wa.me/233596613521" target="_blank">0596 613 521</a>
+                </div>
               </div>
-            </div>
 
-            <div class="contact-detail">
-              <div class="c-icon">📍</div>
-              <div>
-                <h4>Location</h4>
-                <p>Koforidua, Eastern Region, Ghana</p>
+              <div class="contact-detail">
+                <div class="c-icon">📍</div>
+                <div>
+                  <h4>Location</h4>
+                  <p>Koforidua, Eastern Region, Ghana</p>
+                </div>
               </div>
-            </div>
 
-            <div class="contact-detail">
-              <div class="c-icon">🌍</div>
-              <div>
-                <h4>Service Area</h4>
-                <p>Koforidua & surrounding Eastern Region communities</p>
+              <div class="contact-detail">
+                <div class="c-icon">🌍</div>
+                <div>
+                  <h4>Service Area</h4>
+                  <p>Koforidua & surrounding Eastern Region communities</p>
+                </div>
               </div>
-            </div>
 
-            <!-- Hours -->
-            <div style="margin-top: 32px; margin-bottom: 8px;">
-              <h4 style="font-size:12px; font-weight:600; letter-spacing:2px; text-transform:uppercase; color:var(--gold); margin-bottom:16px;">Working Hours</h4>
-              <div class="hours-row"><span class="day">Monday – Friday</span><span class="time">7:00am – 6:00pm</span></div>
-              <div class="hours-row"><span class="day">Saturday</span><span class="time">8:00am – 4:00pm</span></div>
-              <div class="hours-row"><span class="day">Sunday</span><span class="closed">Closed</span></div>
-            </div>
+              <!-- Hours -->
+              <div style="margin-top: 32px; margin-bottom: 8px;">
+                <h4
+                  style="font-size:12px; font-weight:600; letter-spacing:2px; text-transform:uppercase; color:var(--gold); margin-bottom:16px;">
+                  Working Hours</h4>
+                <div class="hours-row"><span class="day">Monday – Friday</span><span class="time">7:00am – 6:00pm</span>
+                </div>
+                <div class="hours-row"><span class="day">Saturday</span><span class="time">8:00am – 4:00pm</span></div>
+                <div class="hours-row"><span class="day">Sunday</span><span class="closed">Closed</span></div>
+              </div>
 
-            <a href="https://wa.me/233596613521?text=Hello%20Golden%20Broom!%20I%20would%20like%20to%20book%20a%20cleaning%20service."
-               class="whatsapp-btn" target="_blank">
-              <span class="wa-icon"><img class="wa-ico" src="images/whatsapp-logo.webp" alt="" width="22" height="22"></span>
-              Chat With Us on WhatsApp
-            </a>
-          </aside>
+              <a href="https://wa.me/233596613521?text=Hello%20Golden%20Broom!%20I%20would%20like%20to%20book%20a%20cleaning%20service."
+                class="whatsapp-btn" target="_blank">
+                <span class="wa-icon"><img class="wa-ico" src="images/whatsapp-logo.webp" alt="" width="22"
+                    height="22"></span>
+                Chat With Us on WhatsApp
+              </a>
+            </aside>
+          </div>
+
+          <!-- RIGHT: Booking Form -->
+          <div>
+            <article class="booking-form-card">
+              <h3>Booking Request</h3>
+              <p>Tell us what you need and we'll confirm availability and pricing within 24 hours.</p>
+
+              <div id="bookingForm">
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="fullname">Full Name *</label>
+                    <input type="text" id="fullname" placeholder="Your full name" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" placeholder="e.g. 0596 613 521" required />
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="location">Your Location / Area *</label>
+                  <input type="text" id="location" placeholder="e.g. Koforidua New Juaben, Effiduase..." required />
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="service">Service Needed *</label>
+                    <select id="service" required>
+                      <option value="" disabled selected>Select a service</option>
+                      <option>Regular Cleaning</option>
+                      <option>Deep Cleaning</option>
+                      <option>Move-in / Move-out Clean</option>
+                      <option>Laundry & Ironing</option>
+                      <option>Outdoor & Lawn Care</option>
+                      <option>Pest Control</option>
+                      <option>Multiple Services</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="date">Preferred Date *</label>
+                    <input type="date" id="date" required />
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="bedrooms">Number of Bedrooms</label>
+                    <select id="bedrooms">
+                      <option value="" disabled selected>Select</option>
+                      <option>Single room / Studio</option>
+                      <option>1 Bedroom</option>
+                      <option>2 Bedrooms</option>
+                      <option>3 Bedrooms</option>
+                      <option>4+ Bedrooms</option>
+                      <option>Office / Commercial</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="frequency">How Often?</label>
+                    <select id="frequency">
+                      <option value="" disabled selected>Select</option>
+                      <option>One-time only</option>
+                      <option>Weekly</option>
+                      <option>Bi-weekly</option>
+                      <option>Monthly</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="message">Additional Information</label>
+                  <textarea id="message"
+                    placeholder="Any special requests, access instructions, or questions..."></textarea>
+                </div>
+
+                <button class="btn btn-gold" onclick="submitForm()" style="width:100%; font-size:16px; padding:16px;">
+                  Submit Booking Request
+                </button>
+                <div class="success-msg" id="successMsg">
+                  ✅ Thank you! Your booking request has been received. We will contact you on <strong
+                    id="confirmPhone"></strong> within 24 hours to confirm.
+                </div>
+              </div>
+
+            </article>
+          </div>
+
         </div>
-
-        <!-- RIGHT: Booking Form -->
-        <div>
-          <article class="booking-form-card">
-            <h3>Booking Request</h3>
-            <p>Tell us what you need and we'll confirm availability and pricing within 24 hours.</p>
-
-            <div id="bookingForm">
-              <div class="form-row">
-                <div class="form-group">
-                  <label for="fullname">Full Name *</label>
-                  <input type="text" id="fullname" placeholder="Your full name" required />
-                </div>
-                <div class="form-group">
-                  <label for="phone">Phone Number *</label>
-                  <input type="tel" id="phone" placeholder="e.g. 0596 613 521" required />
-                </div>
-              </div>
-
-              <div class="form-group">
-                <label for="location">Your Location / Area *</label>
-                <input type="text" id="location" placeholder="e.g. Koforidua New Juaben, Effiduase..." required />
-              </div>
-
-              <div class="form-row">
-                <div class="form-group">
-                  <label for="service">Service Needed *</label>
-                  <select id="service" required>
-                    <option value="" disabled selected>Select a service</option>
-                    <option>Regular Cleaning</option>
-                    <option>Deep Cleaning</option>
-                    <option>Move-in / Move-out Clean</option>
-                    <option>Laundry & Ironing</option>
-                    <option>Outdoor & Lawn Care</option>
-                    <option>Pest Control</option>
-                    <option>Multiple Services</option>
-                  </select>
-                </div>
-                <div class="form-group">
-                  <label for="date">Preferred Date *</label>
-                  <input type="date" id="date" required />
-                </div>
-              </div>
-
-              <div class="form-row">
-                <div class="form-group">
-                  <label for="bedrooms">Number of Bedrooms</label>
-                  <select id="bedrooms">
-                    <option value="" disabled selected>Select</option>
-                    <option>Single room / Studio</option>
-                    <option>1 Bedroom</option>
-                    <option>2 Bedrooms</option>
-                    <option>3 Bedrooms</option>
-                    <option>4+ Bedrooms</option>
-                    <option>Office / Commercial</option>
-                  </select>
-                </div>
-                <div class="form-group">
-                  <label for="frequency">How Often?</label>
-                  <select id="frequency">
-                    <option value="" disabled selected>Select</option>
-                    <option>One-time only</option>
-                    <option>Weekly</option>
-                    <option>Bi-weekly</option>
-                    <option>Monthly</option>
-                  </select>
-                </div>
-              </div>
-
-              <div class="form-group">
-                <label for="message">Additional Information</label>
-                <textarea id="message" placeholder="Any special requests, access instructions, or questions..."></textarea>
-              </div>
-
-              <button class="btn btn-gold" onclick="submitForm()" style="width:100%; font-size:16px; padding:16px;">
-                Submit Booking Request
-              </button>
-              <div class="success-msg" id="successMsg">
-                ✅ Thank you! Your booking request has been received. We will contact you on <strong id="confirmPhone"></strong> within 24 hours to confirm.
-              </div>
-            </div>
-
-          </article>
-        </div>
-
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- FOOTER -->
+    <!-- FOOTER -->
   </main>
-<footer class="footer">
+  <footer class="footer">
     <div class="container">
       <div class="footer-grid">
         <section class="footer-brand">
@@ -353,13 +393,15 @@
             <li><a href="services.html">Services</a></li>
             <li><a href="about.html">About Us</a></li>
             <li><a href="contact.html">Contact</a>
-    <a href="portal.html#login">Login / Book</a></li>
+              <a href="portal.html#login">Login / Book</a>
+            </li>
           </ul>
         </section>
         <section class="footer-col">
           <h4>Contact</h4>
           <p>📞 <a href="tel:0596613521" style="color:var(--grey);">0596 613 521</a></p>
-          <p><img class="wa-ico" src="images/whatsapp-logo.webp" alt="" width="22" height="22"> <a href="https://wa.me/233596613521" target="_blank" style="color:var(--grey);">WhatsApp Us</a></p>
+          <p><img class="wa-ico" src="images/whatsapp-logo.webp" alt="" width="22" height="22"> <a
+              href="https://wa.me/233596613521" target="_blank" style="color:var(--grey);">WhatsApp Us</a></p>
           <p>📍 Koforidua, Eastern Region</p>
           <p>🕐 Mon – Sat: 7am – 6pm</p>
         </section>
@@ -371,7 +413,8 @@
     </div>
   </footer>
 
-  <a href="https://wa.me/233596613521" class="wa-float" target="_blank" title="Chat on WhatsApp"><img class="wa-ico" src="images/whatsapp-logo.webp" alt="" width="22" height="22"></a>
+  <a href="https://wa.me/233596613521" class="wa-float" target="_blank" title="Chat on WhatsApp"><img class="wa-ico"
+      src="images/whatsapp-logo.webp" alt="" width="22" height="22"></a>
 
   <script>
     function toggleMenu() {
@@ -384,11 +427,11 @@
     dateInput.setAttribute('min', today);
 
     function submitForm() {
-      const name    = document.getElementById('fullname').value.trim();
-      const phone   = document.getElementById('phone').value.trim();
+      const name = document.getElementById('fullname').value.trim();
+      const phone = document.getElementById('phone').value.trim();
       const location = document.getElementById('location').value.trim();
       const service = document.getElementById('service').value;
-      const date    = document.getElementById('date').value;
+      const date = document.getElementById('date').value;
 
       if (!name || !phone || !location || !service || !date) {
         alert('Please fill in all required fields (marked with *).');
@@ -403,4 +446,5 @@
     }
   </script>
 </body>
+
 </html>
